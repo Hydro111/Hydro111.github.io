@@ -1,0 +1,9 @@
+P6
+#define _ /*
+6 4
+255#*/
+#include <stdio.h>
+int main() {
+	printf("hello, world!\n");
+	return 0;
+}
